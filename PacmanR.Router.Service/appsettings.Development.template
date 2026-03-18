@@ -1,0 +1,32 @@
+{
+  "Serilog": {
+    "MinimumLevel": {
+      "Default": "Information",
+      "Override": {
+        "Microsoft": "Information",
+        "System": "Warning"
+      }
+    },
+    "Enrich": [
+      "FromLogContext"
+    ],
+    "WriteTo": {
+      "0": "Console",
+      "1": "DiagnosticTrace"
+    }
+  },
+  "ControllerAuthorizationSettings": {
+    "AuthorizationShemes": {
+      "pacman/access": {
+        "Audience": "pacman/access",
+        "SharedKey": "key",
+        "Default": true
+      }
+    }
+  },
+  "UpstreamHttpClientSettings": {
+    "ConnectionString": "https://pacman.dev.dating/api/v1/upstream/",
+    "AuthenticationMethod": "Bearer",
+    "AuthenticationToken": "TOken"
+  }
+}

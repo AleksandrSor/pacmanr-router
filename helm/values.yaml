@@ -1,0 +1,17 @@
+image:
+  repository: docker-reg-001/pacmanr-router
+service:
+  type: ClusterIP
+  port: 80
+  targetPort: 5000
+ingress:
+  host: pacman
+  tls:
+    - hosts:
+      - pacman
+      secretName: pacman-tls
+  hosts:
+    - host: pacman
+      paths: 
+      - path: "/api/v1/router"
+secrets: true

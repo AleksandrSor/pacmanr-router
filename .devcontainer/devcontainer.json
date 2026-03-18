@@ -1,0 +1,61 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+// README at: https://github.com/devcontainers/templates/tree/main/src/go
+{
+	"name": "pacmanr-router",
+	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
+	"image": "mcr.microsoft.com/dotnet/sdk:8.0",
+	"features": {
+		"ghcr.io/devcontainers/features/common-utils:2": {},
+		"ghcr.io/devcontainers/features/dotnet:2": {
+            "version": "8.0",
+            "additionalVersions": "latest",
+            "dotnetRuntimeVersions": "latest, 8.0",
+            "aspnetCoreRuntimeVersions": "latest, 8.0"
+        }
+	},
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-vscode-remote.remote-containers",
+                "ms-azuretools.vscode-docker",
+                "ms-dotnettools.csdevkit",
+                "GitHub.copilot",
+                "GitHub.copilot-chat",
+                "eamodio.gitlens",
+                "oderwat.indent-rainbow"
+            ],
+            "settings": {
+                //"terminal.integrated.shell.linux": "/bin/bash",
+                "editor.formatOnSave": true,
+                "dotnetAcquisitionExtension.existingDotnetPath": [
+                    {
+                        "extensionId": "ms-dotnettools.csharp",
+                        "path": "/usr/share/dotnet/dotnet"
+                    },
+                    {
+                        "extensionId": "ms-dotnettools.csdevkit",
+                        "path": "/usr/share/dotnet/dotnet"
+                    }
+                ]
+            }
+        }
+    },
+    "mounts": [
+        "source=${localWorkspaceFolderBasename}-vscode,target=/root/.vscode-server,type=volume"
+        //     "source=${localWorkspaceFolder}/.aws,target=/root/.aws,type=bind,consistency=cached",
+        //     "source=${localWorkspaceFolder}/.kube,target=/root/.kube,type=bind,consistency=cached"
+    ],
+    "runArgs": [
+        "--platform=linux/amd64",
+        // "--env-file",
+        // ".devcontainer/secrets.env"
+    ],
+    "containerEnv": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        // "ASPNETCORE_URLS": "http://*:5001/"
+    },
+    "appPort": [
+        "5019:5000"
+    ],
+
+}

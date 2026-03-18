@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <OutputType>Library</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../PacmanR.Router.Packager.Abstraction/PacmanR.Router.Packager.Abstraction.csproj" />
+    <ProjectReference Include="../PacmanR.Upstreams.Client.Http/PacmanR.Upstreams.Client.Http.csproj" />
+    <ProjectReference Include="../PacmanRelease.Stages.Repository.httpRepository/PacmanRelease.Stages.Repository.httpRepository.csproj" />
+  </ItemGroup>
+
+</Project>

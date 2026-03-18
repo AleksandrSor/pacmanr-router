@@ -1,0 +1,11 @@
+{
+  "ControllerAuthorizationSettings": {
+    "AuthorizationShemes": {
+      "pacman/access": {
+        "Audience": "pacman/access",
+        "SharedKey": "PacmanAccessSharedKey_ReplaceItInProd",
+        "Default": true
+      }
+    }
+  }
+}

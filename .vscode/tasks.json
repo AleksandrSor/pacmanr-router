@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "dotnet",
+			"task": "build",
+			"group": "build",
+			"problemMatcher": [],
+			"label": "build"
+		},
+		{
+			"type": "dotnet",
+			"task": "watch PacmanR.Router.Service",
+			"file": "${workspaceFolder}/PacmanR.Router.Service/PacmanR.Router.Service.csproj",
+			"problemMatcher": [],
+			"label": "watch"
+		}
+	]
+}

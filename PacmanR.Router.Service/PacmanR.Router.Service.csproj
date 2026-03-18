@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Elastic.Serilog.Sinks" Version="8.12.3" />
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../PacmanR.Router.Client.Model/PacmanR.Router.Client.Model.csproj" />
+    <ProjectReference Include="../PacmanR.Router.Delivery.Gitlab/PacmanR.Router.Delivery.Gitlab.csproj" />
+    <ProjectReference Include="../PacmanR.Router.Domain.Mongo/PacmanR.Router.Domain.Mongo.csproj" />
+    <ProjectReference Include="../PacmanR.Router.Packager/PacmanR.Router.Packager.csproj" />
+    <ProjectReference Include="../PacmanR.Upstreams.Client.Http/PacmanR.Upstreams.Client.Http.csproj" />
+    <ProjectReference Include="../PacmanRelease.Identity.ClientAuthorization.JWT/PacmanRelease.Identity.ClientAuthorization.JWT.csproj" />
+    <ProjectReference Include="../PacmanRelease.Stages.Repository.httpRepository/PacmanRelease.Stages.Repository.httpRepository.csproj" />
+  </ItemGroup>
+
+</Project>
